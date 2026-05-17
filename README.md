@@ -251,7 +251,7 @@ instagram-assistant/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/instagram-assistant.git
+git clone  https://github.com/MrRanjan12/instagram-ai-assistant.git
 
 cd instagram-assistant
 ```
