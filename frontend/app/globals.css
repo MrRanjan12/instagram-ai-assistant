@@ -1,0 +1,21 @@
+@import "tailwindcss";
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    var(--color-bg-raised) 25%,
+    var(--color-bg-hover) 37%,
+    var(--color-bg-raised) 63%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+}     
